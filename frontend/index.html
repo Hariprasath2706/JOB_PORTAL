@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JobMatch - Smart Job Recommendations</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <nav class="navbar" id="navbar"></nav>
+
+  <header class="hero">
+    <div class="container">
+      <h1>Find jobs that actually fit you</h1>
+      <p>JobMatch scores every job against your skills, experience and preferences — so you see the right roles first, not just the newest ones.</p>
+      <form class="search-box" id="heroSearchForm">
+        <input type="text" id="heroSearchInput" placeholder="Search job titles, skills, or companies...">
+        <button type="submit" class="btn btn-primary">Search</button>
+      </form>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>How it works</h2>
+      </div>
+      <div class="grid">
+        <div class="job-card">
+          <div class="job-title">1. Build your profile</div>
+          <p style="color:var(--text-muted);font-size:0.9rem;">Add your skills, experience level and job preferences.</p>
+        </div>
+        <div class="job-card">
+          <div class="job-title">2. Get scored matches</div>
+          <p style="color:var(--text-muted);font-size:0.9rem;">Our engine ranks jobs by skill overlap, experience fit, location and salary alignment.</p>
+        </div>
+        <div class="job-card">
+          <div class="job-title">3. Apply with confidence</div>
+          <p style="color:var(--text-muted);font-size:0.9rem;">Focus on roles where you're a genuinely strong fit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer>© 2026 JobMatch. Built with Node, Express, MySQL & vanilla JS.</footer>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById('heroSearchForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const q = document.getElementById('heroSearchInput').value.trim();
+      window.location.href = `jobs.html${q ? '?search=' + encodeURIComponent(q) : ''}`;
+    });
+  </script>
+</body>
+</html>

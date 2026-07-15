@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Browse Jobs - JobMatch</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="jobs">
+  <nav class="navbar" id="navbar"></nav>
+
+  <div class="container section">
+    <div class="section-title">
+      <h2>Browse all jobs</h2>
+      <p id="resultCount"></p>
+    </div>
+
+    <div class="filter-bar">
+      <input type="text" id="searchInput" placeholder="Search title or description...">
+      <input type="text" id="locationFilter" placeholder="Location">
+      <select id="typeFilter">
+        <option value="">All job types</option>
+        <option value="full-time">Full-time</option>
+        <option value="part-time">Part-time</option>
+        <option value="internship">Internship</option>
+        <option value="remote">Remote</option>
+        <option value="contract">Contract</option>
+      </select>
+      <select id="expFilter">
+        <option value="">All experience levels</option>
+        <option value="entry">Entry</option>
+        <option value="junior">Junior</option>
+        <option value="mid">Mid</option>
+        <option value="senior">Senior</option>
+        <option value="lead">Lead</option>
+      </select>
+      <select id="categoryFilter">
+        <option value="">All categories</option>
+      </select>
+    </div>
+
+    <div class="grid" id="jobList">
+      <div class="loader">Loading jobs...</div>
+    </div>
+  </div>
+
+  <footer>© 2026 JobMatch. Built with Node, Express, MySQL & vanilla JS.</footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/jobs.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign up - JobMatch</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="register">
+  <nav class="navbar" id="navbar"></nav>
+
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <h2>Create your account</h2>
+      <p class="subtitle">Get matched with jobs suited to your skills.</p>
+
+      <div class="alert" id="alertBox"></div>
+
+      <form id="registerForm">
+        <div class="form-group">
+          <label for="fullName">Full name</label>
+          <input type="text" id="fullName" required placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required placeholder="you@example.com">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" required minlength="6" placeholder="At least 6 characters">
+          </div>
+          <div class="form-group">
+            <label for="confirmPassword">Confirm password</label>
+            <input type="password" id="confirmPassword" required minlength="6" placeholder="Repeat password">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="role">I am a</label>
+          <select id="role">
+            <option value="candidate">Candidate (job seeker)</option>
+            <option value="employer">Employer</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" id="registerBtn">Create account</button>
+      </form>
+
+      <p class="form-note">Already have an account? <a href="login.html">Log in</a></p>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

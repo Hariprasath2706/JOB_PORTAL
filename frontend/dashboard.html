@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recommended for You - JobMatch</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dashboard">
+  <nav class="navbar" id="navbar"></nav>
+
+  <div class="container section">
+    <div class="dashboard-layout">
+      <aside class="sidebar">
+        <h3>Your Activity</h3>
+        <div id="sidebarStats">
+          <div class="loader">Loading...</div>
+        </div>
+        <a href="profile.html" class="btn btn-outline btn-block" style="margin-top:16px;">Update Profile</a>
+      </aside>
+
+      <div>
+        <div class="section-title">
+          <h2>Recommended for you</h2>
+          <p>Ranked by skill, experience &amp; location fit</p>
+        </div>
+        <div id="emptyState" class="empty-state" style="display:none;"></div>
+        <div class="grid" id="recommendationList">
+          <div class="loader">Finding your best matches...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2026 JobMatch. Built with Node, Express, MySQL & vanilla JS.</footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile - JobMatch</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="profile">
+  <nav class="navbar" id="navbar"></nav>
+
+  <div class="container section" style="max-width:700px;">
+    <div class="section-title">
+      <h2>My Profile</h2>
+      <p>Better profile data = better recommendations</p>
+    </div>
+
+    <div class="auth-card" style="max-width:100%;">
+      <div class="alert" id="alertBox"></div>
+
+      <form id="profileForm">
+        <div class="form-group">
+          <label for="fullName">Full name</label>
+          <input type="text" id="fullName" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="experienceLevel">Experience level</label>
+            <select id="experienceLevel">
+              <option value="entry">Entry</option>
+              <option value="junior">Junior</option>
+              <option value="mid">Mid</option>
+              <option value="senior">Senior</option>
+              <option value="lead">Lead</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="preferredJobType">Preferred job type</label>
+            <select id="preferredJobType">
+              <option value="full-time">Full-time</option>
+              <option value="part-time">Part-time</option>
+              <option value="internship">Internship</option>
+              <option value="remote">Remote</option>
+              <option value="contract">Contract</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="preferredLocation">Preferred location</label>
+          <input type="text" id="preferredLocation" placeholder="e.g. Erode, TN">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="salaryMin">Expected salary min (₹/year)</label>
+            <input type="number" id="salaryMin" placeholder="300000">
+          </div>
+          <div class="form-group">
+            <label for="salaryMax">Expected salary max (₹/year)</label>
+            <input type="number" id="salaryMax" placeholder="600000">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="skillChipInput">Skills</label>
+          <div class="chip-input" id="chipContainer" style="position:relative;">
+            <input type="text" id="chipInput" placeholder="Type a skill and press Enter (e.g. React)">
+          </div>
+          <div id="skillSuggestions" style="border:1px solid var(--border);border-top:none;border-radius:0 0 8px 8px;overflow:hidden;"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="bio">Short bio</label>
+          <textarea id="bio" rows="3" placeholder="Tell employers a bit about yourself"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="saveBtn">Save Profile</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>© 2026 JobMatch. Built with Node, Express, MySQL & vanilla JS.</footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>
