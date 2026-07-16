@@ -1,22 +1,10 @@
 const mysql = require('mysql2/promise');
 require('dotenv').config();
 
-// Central connection pool shared across the whole backend.
-// Using a pool (not a single connection) so concurrent requests
-// don't block each other.
-const pool = mysql.createPool({
-  host: process.env.DB_HOST || 'localhost',
-  port: process.env.DB_PORT || 3306,
-  user: process.env.DB_USER || 'root',
-  password: process.env.DB_PASSWORD || '',
-  database: process.env.DB_NAME || 'job_recommendation_db',
-  waitForConnections: true,
-  connectionLimit: 10,
-  queueLimit: 0,
-  dateStrings: true
-});
+// Use Railway public URL (single connection string)
+const pool = mysql.createPool(process.env.MYSQL_PUBLIC_URL);
 
-// Quick sanity check at startup
+// Test connection
 async function testConnection() {
   try {
     const conn = await pool.getConnection();
